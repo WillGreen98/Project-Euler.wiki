@@ -1,19 +1,19 @@
 # Repo Status
 
 ## Problem: 1
-## Status:
-## Update:
-## Answer:
+## Status: Answered
+## Update: N/A
+## Answer: 233168
 
 ## Problem: 2
-## Status:
-## Update:
-## Answer:
+## Status: Answered
+## Update: N/A
+## Answer: 4613732
 
 ## Problem: 3
-## Status:
-## Update:
-## Answer:
+## Status: Answered
+## Update: N/A
+## Answer: 6857
 
 ## Problem: 4
 ## Status:
